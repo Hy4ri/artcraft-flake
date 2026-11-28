@@ -1,10 +1,10 @@
 {
   "anicraft": {
     "hashes": {
-      "aarch64-linux": "sha256-q6KkOz2WthkFOG1zivnWNoCd4j3brh5sq7Rz7nnbKK0=",
-      "x86_64-linux": "sha256-o6h5W9aupLS8XKDybCJqByMw04/pP07fVSY2Dr9xVv0="
+      "aarch64-linux": "sha256-MkS9iyb/2WYCVZUkqfOgaHd6D0Ic6HDVxX3VeKbTDoI=",
+      "x86_64-linux": "sha256-yDt4wSk783kgrv6L3KREPPHVP+xFBJmHL8f+UkPrEU0="
     },
-    "version": "0.2.1"
+    "version": "0.3.0"
   },
   "bimcraft": {
     "hashes": {
