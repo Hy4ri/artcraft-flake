@@ -17,10 +17,10 @@
   },
   "cadcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-sUnbS99h0TX8tAznNhgox1sY1vP3EOFlyhfzCBnSMhI=",
-      "x86_64-linux": "sha256-V7bxtBtPPFQqgvEDIC7Rp3lEDl/40lwI72ar2hqMsbk="
+      "aarch64-linux": "sha256-ML70FXUAQEg4OqoMQQCarcJBPcNK6BbSiCYtX7OlFfc=",
+      "x86_64-linux": "sha256-tjan5+WkF/PzQlFnATuEipgpuWHyE3JgNlSlUjUk3/Q="
     },
-    "version": "0.20.1"
+    "version": "0.21.0"
   },
   "craft-anything": {
     "hashes": {
@@ -31,17 +31,17 @@
   },
   "deckcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-IOuNgoR+GonPwm61uATIQG5m4MZOK/xgEjb0rQRvayE=",
-      "x86_64-linux": "sha256-7HWqrvEKbcSBP36/D3/Y+YBSDFs9BRuj12IEyeXXb+o="
+      "aarch64-linux": "sha256-8KZslkkEhNmc3NHCB57jeFUeRRcfEuHlS+s7g4e4/qQ=",
+      "x86_64-linux": "sha256-O6J2y5lLWYqiDfw9MqqjmgJd7qxZrquixVwSCwfZIMg="
     },
-    "version": "0.19.1"
+    "version": "0.20.0"
   },
   "designcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-CszzA9olsOGtKwCk2BLekgekX+wjbBlCHZpATJ0pHdY=",
-      "x86_64-linux": "sha256-IR50ufXO5b/DzbRpg9C9sf29CRZL/YB/T/cHBpNdQK4="
+      "aarch64-linux": "sha256-pWDUGX4VPbzMwu1prESNt/VKL2Faox7wrkpbLOmwOgQ=",
+      "x86_64-linux": "sha256-zvOVbLvU3xCHvIRSAOWeXEeGZqQLGCnUuWWS4Af9m6Y="
     },
-    "version": "0.21.1"
+    "version": "0.22.0"
   },
   "effectcraft": {
     "hashes": {
@@ -66,24 +66,24 @@
   },
   "filmcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-zc49gyYgx89xUOZgn9mK2XAufUxX+CeqtWLofYFuoT8=",
-      "x86_64-linux": "sha256-Pk/qPLjUc+aPGJoKh5K6RhYPq1B62rOriSAHP9QfJPo="
+      "aarch64-linux": "sha256-TsrJXPaRYrzx1uG0dC/5cXVCVaK06td1TqwiKN8g2n4=",
+      "x86_64-linux": "sha256-QCP4yGTuK/m2YxnNW25xnmbF9JuJJyCueL9iJTr4050="
     },
-    "version": "0.20.1"
+    "version": "0.21.0"
   },
   "gridcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-wFNzo2bm3e0yATgMuCs6ChN1aaGxItN8Gw7PAcvUa3U=",
-      "x86_64-linux": "sha256-jZe7otW7AP1p7VUGSFLB/ZFN5A1ezVXKAcjfgbgolG0="
+      "aarch64-linux": "sha256-NK/ajRFSIYXRPFTiyp1tfSjVS+XB4YlKuQ/ZKMNrz1M=",
+      "x86_64-linux": "sha256-yZC7gRaNUDgqxRlLCcuT20zTeiHM1RfBkPVVf1cjMWU="
     },
-    "version": "0.19.1"
+    "version": "0.20.0"
   },
   "lightcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-roxVfvcCjL+u/hBcJ8MM75SQ0lwZmAPD8cvgcrw517Y=",
-      "x86_64-linux": "sha256-sSPeFpFYCaeeZLpO467p4c3tbvI7c3wG+Bzcfi8obWI="
+      "aarch64-linux": "sha256-Qahx8E8nTrBsIV+RrwHvyTtiRrA89432vVYX1zUlA2g=",
+      "x86_64-linux": "sha256-EDsxeAR752jSn4hhYwhgSjR0wwVXW9QvkiEDk58VJGw="
     },
-    "version": "0.21.1"
+    "version": "0.22.0"
   },
   "mailcraft": {
     "hashes": {
