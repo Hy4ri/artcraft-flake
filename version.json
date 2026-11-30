@@ -52,17 +52,17 @@
   },
   "fieldcraft": {
     "hashes": {
-      "x86_64-linux": "sha256-mHvmTtlvFo1uciSos93KwCqjwX9Ej2SQyIs4aDeOFwg="
+      "x86_64-linux": "sha256-+LO0NDYQDnwVNBC4j79wq7XpH0sYgbuG9XVcZOBpPdc="
     },
     "owner": "tangency-labs",
-    "version": "0.8.1"
+    "version": "0.9.0"
   },
   "figcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-sn3uEL5dtQ3vA97jvkcLwvnOUIvhaQ51tHZTVNK4nIg=",
-      "x86_64-linux": "sha256-gnbSrFXG939686QRqbAEFdP+sLWWB6VFIzETQOZT/Bk="
+      "aarch64-linux": "sha256-crwzPGK/1TmX6CpObOAbvDCVSbJMPaI0X0jmlg6qwug=",
+      "x86_64-linux": "sha256-/WQOezr4GlqGYcgI81POTwkC0uBa8RH2Gvno1gNDO2A="
     },
-    "version": "0.18.1"
+    "version": "0.19.0"
   },
   "filmcraft": {
     "hashes": {
@@ -87,11 +87,11 @@
   },
   "mailcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-Gwv42a746SRguD5G5dvTn/iu200YoszVg/C9meYHlBM=",
-      "x86_64-linux": "sha256-2fkyHW3+Y2+3rQdYUXMRpBbokG03DU+73vsM0mj9UIE="
+      "aarch64-linux": "sha256-C3hAWl9moNJfJs/+CtBGtXDblXmXjlvVwwkOy3/UyYA=",
+      "x86_64-linux": "sha256-eytobuknd3OvYAa4bzHOxzcMuTMVsIDr9nf080b9FpU="
     },
     "owner": "UCS-Care-Group",
-    "version": "0.15.0"
+    "version": "0.16.0"
   },
   "materialcraft": {
     "hashes": {
