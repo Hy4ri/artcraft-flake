@@ -52,10 +52,10 @@
   },
   "fieldcraft": {
     "hashes": {
-      "x86_64-linux": "sha256-+LO0NDYQDnwVNBC4j79wq7XpH0sYgbuG9XVcZOBpPdc="
+      "x86_64-linux": "sha256-w1KN8AEp4JXOTKtcazHoSOZsRLHGhdFCR1y9MQ/5DHs="
     },
     "owner": "tangency-labs",
-    "version": "0.9.0"
+    "version": "0.9.1"
   },
   "figcraft": {
     "hashes": {
@@ -102,10 +102,10 @@
   },
   "pdfcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-6LbEj+nSZR21qjF9cykgZ7TwXuxOImF3PoFOLKWTq+Y=",
-      "x86_64-linux": "sha256-Tt49vJZct8elE5KoOM7wVR8XN7HYpLkY5tG72IN05Lw="
+      "aarch64-linux": "sha256-BMYQWVTC2G+aAZDPzcL6VKuqZQs3UpaSV696oUjWUKI=",
+      "x86_64-linux": "sha256-y6K59CU47YCL0H46T1JtfrvXOj9pWwtdSSMu78jNlDU="
     },
-    "version": "0.23.0"
+    "version": "0.23.1"
   },
   "photocraft": {
     "hashes": {
