@@ -145,9 +145,9 @@
   },
   "wordcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-Y9iy4CDSQQALVls4bNBbuiLQuXxIS18RwJzGMeUXSco=",
-      "x86_64-linux": "sha256-7I2MwrkgSsA9E4DOyRDe/fLohQ2T6bh9YYTq/vYZaLQ="
+      "aarch64-linux": "sha256-T3VRz2OHg9xVHRP3dD7D8FqTAX4DVlR3HxKYK7kymR4=",
+      "x86_64-linux": "sha256-9gh+e0rjsezU75/p4y2xB8ojcXzs4aEbe2FA1B6nFq8="
     },
-    "version": "0.19.1"
+    "version": "0.20.0"
   }
 }
