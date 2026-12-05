@@ -116,11 +116,11 @@
   },
   "solidcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-4GRlMeex9CBG3SpYctdmK7RgIDtXpqyg98awx/pwa/U=",
-      "x86_64-linux": "sha256-cdP3rb866XG/uCF9Ns/eZWcI8iHQI9jj4UX3IchIVxE="
+      "aarch64-linux": "sha256-l7VTjTderg7SXFft8VE26bShApGguguqzM2vjf9Q+8s=",
+      "x86_64-linux": "sha256-3GICrJ/xRS+JaJpgtJUoTf+cdEi6ywBKSHz71FdklKs="
     },
     "owner": "tangency-labs",
-    "version": "0.54.1"
+    "version": "0.55.0"
   },
   "soundcraft": {
     "hashes": {
@@ -145,9 +145,9 @@
   },
   "wordcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-T3VRz2OHg9xVHRP3dD7D8FqTAX4DVlR3HxKYK7kymR4=",
-      "x86_64-linux": "sha256-9gh+e0rjsezU75/p4y2xB8ojcXzs4aEbe2FA1B6nFq8="
+      "aarch64-linux": "sha256-iBQ6gf+xkM94ha0Uy0QeBtm8dJwg9nPMARleV4I5FoM=",
+      "x86_64-linux": "sha256-NG7zlE8jh4Ovuv9etPSM2hoBokKVBbO0EEpbQO64z7I="
     },
-    "version": "0.20.0"
+    "version": "0.20.1"
   }
 }
