@@ -109,18 +109,18 @@
   },
   "photocraft": {
     "hashes": {
-      "aarch64-linux": "sha256-/MgcOK5ixy+p9P0ew9GDlkk7omFmJ5LWmVzDWQXOcdI=",
-      "x86_64-linux": "sha256-Q4Ou9noHzDcK0lCm7WABUgXT5sRj+vP/Sw9nuBeMz8g="
+      "aarch64-linux": "sha256-/j8LenDEQCle37cM4HPJKMuUfpIgPjYFijAJ2FQgMLw=",
+      "x86_64-linux": "sha256-T7PFSMjBWQJS4XRzBlkljAO6MfEnKjP/FGaF03NyDU8="
     },
-    "version": "0.23.1"
+    "version": "0.24.1"
   },
   "solidcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-l7VTjTderg7SXFft8VE26bShApGguguqzM2vjf9Q+8s=",
-      "x86_64-linux": "sha256-3GICrJ/xRS+JaJpgtJUoTf+cdEi6ywBKSHz71FdklKs="
+      "aarch64-linux": "sha256-0Gsm0rL6Xd5R6jB3CdJ6hRVur9adichOy8EfarbnVms=",
+      "x86_64-linux": "sha256-+s/To5pvs+ZdZLEzqAr8UAHGq8lPi+PYFIrJ6ZtHv6g="
     },
     "owner": "tangency-labs",
-    "version": "0.55.0"
+    "version": "0.56.0"
   },
   "soundcraft": {
     "hashes": {
