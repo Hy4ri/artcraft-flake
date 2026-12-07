@@ -66,10 +66,10 @@
   },
   "filmcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-TsrJXPaRYrzx1uG0dC/5cXVCVaK06td1TqwiKN8g2n4=",
-      "x86_64-linux": "sha256-QCP4yGTuK/m2YxnNW25xnmbF9JuJJyCueL9iJTr4050="
+      "aarch64-linux": "sha256-HUkEE2Jg3FZtxzNafX8sEBulL0Vayh5D9FwmUdwpZDI=",
+      "x86_64-linux": "sha256-iZ6ILgsJ7Lt/OQOzurxh53T7nFFwdOPwxHr7G5G5oXI="
     },
-    "version": "0.21.0"
+    "version": "0.21.1"
   },
   "gridcraft": {
     "hashes": {
@@ -109,10 +109,10 @@
   },
   "photocraft": {
     "hashes": {
-      "aarch64-linux": "sha256-/j8LenDEQCle37cM4HPJKMuUfpIgPjYFijAJ2FQgMLw=",
-      "x86_64-linux": "sha256-T7PFSMjBWQJS4XRzBlkljAO6MfEnKjP/FGaF03NyDU8="
+      "aarch64-linux": "sha256-7w22nHUq0khfOaz64YGo68cxV0KGd2TkzFS6w0/xG3c=",
+      "x86_64-linux": "sha256-7E3Q1Rq76Jkhzupa935tFPF5nsusCB3zDQ60NnChJ2s="
     },
-    "version": "0.24.1"
+    "version": "0.24.2"
   },
   "solidcraft": {
     "hashes": {
@@ -145,9 +145,9 @@
   },
   "wordcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-iBQ6gf+xkM94ha0Uy0QeBtm8dJwg9nPMARleV4I5FoM=",
-      "x86_64-linux": "sha256-NG7zlE8jh4Ovuv9etPSM2hoBokKVBbO0EEpbQO64z7I="
+      "aarch64-linux": "sha256-zA4wRXbPxdp2q/aQc2QB8abYntzKAV/HBppKlaOCKBs=",
+      "x86_64-linux": "sha256-kAUsM7GL7fu7HHZ7GiqWIb4hCu+hOATyyliVkbZZM5o="
     },
-    "version": "0.20.1"
+    "version": "0.20.2"
   }
 }
