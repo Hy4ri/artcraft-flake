@@ -24,10 +24,10 @@
   },
   "craft-anything": {
     "hashes": {
-      "aarch64-linux": "sha256-tCVayAbipZi5/G26To7SGQ5Juq/S9o3X4DfzKU5HKUE=",
-      "x86_64-linux": "sha256-g+wHMMkRfzmRIrMVxj7Uw6jTGsVb3ddMuLM80vdu9wQ="
+      "aarch64-linux": "sha256-ZXjpKgdJ3e8oqX6sk/elLXPoWZkys0ycCgsMkaPQxqk=",
+      "x86_64-linux": "sha256-hB6ZZxZt+DQT8DZCw2dxb9Pw8BddWz3IYX1eeVArnfU="
     },
-    "version": "0.6.1"
+    "version": "0.7.0"
   },
   "deckcraft": {
     "hashes": {
@@ -131,10 +131,10 @@
   },
   "texturecraft": {
     "hashes": {
-      "aarch64-linux": "sha256-wS738mtEwY+0tQB36o3jgTatSweYiFcLPXcLLNZZWr8=",
-      "x86_64-linux": "sha256-R3xp63/IWbMBrSmY0+1O8L8u5mFEanJHYT4ns3HTnsE="
+      "aarch64-linux": "sha256-I++XedTe3XKY7PK1IGRNkSUYhkeP0fWib/Gy/ZgBrp0=",
+      "x86_64-linux": "sha256-nOLv7FRq3fOcwIn+5VY96WJpaQrmMhf9Gz+IMjXcfjQ="
     },
-    "version": "0.7.1"
+    "version": "0.7.2"
   },
   "vectorcraft": {
     "hashes": {
