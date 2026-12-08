@@ -95,10 +95,10 @@
   },
   "materialcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-Q6N7akhN398FnJB/Pv9VPyDaJN0szUpaCI9dXLOLRBU=",
-      "x86_64-linux": "sha256-QxFfjT4v7o+fKbwHsDyYTC6PbQTg4ZWUOdc+xc32gw4="
+      "aarch64-linux": "sha256-ptruxqSdSzHZHJdBAflaD3UxlitVvzubiaDbYQCmD68=",
+      "x86_64-linux": "sha256-96Ptx0n7ZQ4FBNclYBnZ9U+59ia0IPKclLj4Il/wPzk="
     },
-    "version": "0.4.1"
+    "version": "0.5.0"
   },
   "pdfcraft": {
     "hashes": {
@@ -109,18 +109,18 @@
   },
   "photocraft": {
     "hashes": {
-      "aarch64-linux": "sha256-7w22nHUq0khfOaz64YGo68cxV0KGd2TkzFS6w0/xG3c=",
-      "x86_64-linux": "sha256-7E3Q1Rq76Jkhzupa935tFPF5nsusCB3zDQ60NnChJ2s="
+      "aarch64-linux": "sha256-FRDW0RVRT4xDqTUnbQRVjprBCcQrA6gPMoJJljMbk+o=",
+      "x86_64-linux": "sha256-uDRL18e5j9s841iulzs5q9Mdp+lECJRqYi5ynDsqblc="
     },
-    "version": "0.24.2"
+    "version": "0.24.3"
   },
   "solidcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-brWmCM9H2urW7pDHlKs4ai/PHAV09y6ZFCkzHHfCMUs=",
-      "x86_64-linux": "sha256-BDbtUo0jOcxo1coCOoPt6CPwZdepetFZW+XVRixTvg8="
+      "aarch64-linux": "sha256-abRFNIqdqlR4DtZJNsGfs+smeAPVCbLcBValYV5Y4d4=",
+      "x86_64-linux": "sha256-990ENdpE8+rAxNiUlJ43WlH+S5+oJUI5re0Na3OEtwE="
     },
     "owner": "tangency-labs",
-    "version": "0.57.0"
+    "version": "0.58.0"
   },
   "soundcraft": {
     "hashes": {
@@ -131,17 +131,17 @@
   },
   "texturecraft": {
     "hashes": {
-      "aarch64-linux": "sha256-+co7ph8phl/uRVbZpmfUCuMhFHDiunTl3Bjs3o/lsYw=",
-      "x86_64-linux": "sha256-5AB+HTFRNrBBPGKhLql4Jdslz08ZK4b5fCl376Ghfzs="
+      "aarch64-linux": "sha256-wS738mtEwY+0tQB36o3jgTatSweYiFcLPXcLLNZZWr8=",
+      "x86_64-linux": "sha256-R3xp63/IWbMBrSmY0+1O8L8u5mFEanJHYT4ns3HTnsE="
     },
-    "version": "0.7.0"
+    "version": "0.7.1"
   },
   "vectorcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-Kr2y6WiEs6D/IXFqZSVEuV4rFO9t/4tucmtHWsP7PCo=",
-      "x86_64-linux": "sha256-QdYHl5vb4BL4zWAeojdiEjAmpNsO1EcarugtEUYzEDc="
+      "aarch64-linux": "sha256-Gmhw5AxG2LoIqp+zqb9boOeugm3EMmm4pyoBP6MpKyI=",
+      "x86_64-linux": "sha256-58MxsmYnN5KEMUS7vaWJrZXNvLecIQ/zPV4Q/zU5lfE="
     },
-    "version": "0.25.2"
+    "version": "0.25.3"
   },
   "wordcraft": {
     "hashes": {
