@@ -8,12 +8,12 @@
   },
   "bimcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-cdwM00rCv6XFt1piKiMmOzStcAQr9WABSgF56nRxXzI=",
-      "x86_64-linux": "sha256-N3VBPazp1jFTKTgCO97VOPhe9qyvqctcoV4hbpROUb8="
+      "aarch64-linux": "sha256-2wboR9M9nm4YKkP6N+1G7BuoABoAOUEaeJKlakjoGJg=",
+      "x86_64-linux": "sha256-1pMsVVqrfG53YYIwM/6B4ftMslmCg/QKFls6UNoq408="
     },
     "owner": "IPedrax",
     "repo": "BIMCraft",
-    "version": "0.12.0"
+    "version": "1.0.0-pre.1"
   },
   "cadcraft": {
     "hashes": {
@@ -52,10 +52,10 @@
   },
   "fieldcraft": {
     "hashes": {
-      "x86_64-linux": "sha256-w1KN8AEp4JXOTKtcazHoSOZsRLHGhdFCR1y9MQ/5DHs="
+      "x86_64-linux": "sha256-uORLqADKGvX3ZtB/vvIPojAM76KV7hQl9xYrZrEophg="
     },
     "owner": "tangency-labs",
-    "version": "0.9.1"
+    "version": "0.10.1"
   },
   "figcraft": {
     "hashes": {
@@ -87,11 +87,11 @@
   },
   "mailcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-C3hAWl9moNJfJs/+CtBGtXDblXmXjlvVwwkOy3/UyYA=",
-      "x86_64-linux": "sha256-eytobuknd3OvYAa4bzHOxzcMuTMVsIDr9nf080b9FpU="
+      "aarch64-linux": "sha256-T3z/9Tzm1hSbjmS5uk6iSiJQjvhgvqfu/eSiOKfstl4=",
+      "x86_64-linux": "sha256-4L79NlejnvqmReAQR5oLuXzpXeVrjpRHArgmLFV4nWw="
     },
     "owner": "UCS-Care-Group",
-    "version": "0.16.0"
+    "version": "0.17.0"
   },
   "materialcraft": {
     "hashes": {
@@ -145,9 +145,9 @@
   },
   "wordcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-zA4wRXbPxdp2q/aQc2QB8abYntzKAV/HBppKlaOCKBs=",
-      "x86_64-linux": "sha256-kAUsM7GL7fu7HHZ7GiqWIb4hCu+hOATyyliVkbZZM5o="
+      "aarch64-linux": "sha256-zMX+ewtwXBPderE28WpiaJ9Yp6u9hfP5jalzVIizsL4=",
+      "x86_64-linux": "sha256-wlKKkqGO7Te9GUOTI8+G+2fQUIi1ye+SWlEFwum13ec="
     },
-    "version": "0.20.2"
+    "version": "0.21.0"
   }
 }
