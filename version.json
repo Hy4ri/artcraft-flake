@@ -87,11 +87,11 @@
   },
   "mailcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-T3z/9Tzm1hSbjmS5uk6iSiJQjvhgvqfu/eSiOKfstl4=",
-      "x86_64-linux": "sha256-4L79NlejnvqmReAQR5oLuXzpXeVrjpRHArgmLFV4nWw="
+      "aarch64-linux": "sha256-4lqRhLfk/dpMdsA62/jrsbrB2p2/k7YnDGNAgh7S6ss=",
+      "x86_64-linux": "sha256-VQ/gym6T7KjBs/mWzjKzj+4TZM26Zs1r3BkIG+FsgXQ="
     },
     "owner": "UCS-Care-Group",
-    "version": "0.17.0"
+    "version": "0.17.1"
   },
   "materialcraft": {
     "hashes": {
@@ -109,18 +109,18 @@
   },
   "photocraft": {
     "hashes": {
-      "aarch64-linux": "sha256-FHUIU1AhGxAuD/JTDTb8QA31gVgTBN1BrLk2ag3gdb8=",
-      "x86_64-linux": "sha256-t2l/nto/1A6vg08y7qDiSaDQFh4OUHro177ka9fceBU="
+      "aarch64-linux": "sha256-MpCZze4gqLt5ONgOgM8dGcC3C+G6NZ1lOq61mLrUTn8=",
+      "x86_64-linux": "sha256-tP4llN8UgaPCQ0js+qsmEehZT3Vzc7cJdfWAJjWieFk="
     },
-    "version": "0.24.5"
+    "version": "0.24.6"
   },
   "solidcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-R/8SGOlmW+QMuAWWxBhGAUlw8JC7E8XTj/Z/VRQ3RWc=",
-      "x86_64-linux": "sha256-2HQImvudVb4Qx2HHfPr1Kx0knvVmlX4u4ApHJK37TMw="
+      "aarch64-linux": "sha256-lvUWP8/PaqKMMjX+BoHtYr1mZDsKLnPE/QWgxmiSBbs=",
+      "x86_64-linux": "sha256-+q2IYN6XvQKD+el4QzMON2RwyG1qeb7QlLB1F28RpPE="
     },
     "owner": "tangency-labs",
-    "version": "0.60.1"
+    "version": "0.61.0"
   },
   "soundcraft": {
     "hashes": {
