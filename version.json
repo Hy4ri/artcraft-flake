@@ -52,17 +52,17 @@
   },
   "fieldcraft": {
     "hashes": {
-      "x86_64-linux": "sha256-uORLqADKGvX3ZtB/vvIPojAM76KV7hQl9xYrZrEophg="
+      "x86_64-linux": "sha256-G7Hf7VIM3upLC8aRIbpkzLNpzZ9jxW1mEKWBQQTtUNw="
     },
     "owner": "tangency-labs",
-    "version": "0.10.1"
+    "version": "0.11.0"
   },
   "figcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-wU2gKCK0mXdv5vfaI6LJCMpgN2IthvN+TiWj4xbWePo=",
-      "x86_64-linux": "sha256-+UrJTUQV7VPYgHIH2cxFBhYv7H3VeAnEoZkERX8q+CY="
+      "aarch64-linux": "sha256-8omqecByCyl5pUqouIhv4ae4YBfD060IbBbGpspfzXU=",
+      "x86_64-linux": "sha256-ie/h7jz90duZr+MZQoBFBBUJod7B5krdzdPgZmLlZ7c="
     },
-    "version": "0.20.0"
+    "version": "0.21.0"
   },
   "filmcraft": {
     "hashes": {
