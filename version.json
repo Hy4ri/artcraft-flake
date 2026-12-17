@@ -71,6 +71,13 @@
     },
     "version": "0.21.1"
   },
+  "fontcraft": {
+    "hashes": {
+      "aarch64-linux": "sha256-JTYocFUzZqmbr364UeIl0Ua/O4wm2axuZwPt5AnQiqU=",
+      "x86_64-linux": "sha256-Bmqxyujblzn3lJKK1F0rAssDzcJ26jriEjZh0ezOKCw="
+    },
+    "version": "0.1.0"
+  },
   "gridcraft": {
     "hashes": {
       "aarch64-linux": "sha256-NK/ajRFSIYXRPFTiyp1tfSjVS+XB4YlKuQ/ZKMNrz1M=",
