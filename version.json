@@ -38,10 +38,10 @@
   },
   "designcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-pWDUGX4VPbzMwu1prESNt/VKL2Faox7wrkpbLOmwOgQ=",
-      "x86_64-linux": "sha256-zvOVbLvU3xCHvIRSAOWeXEeGZqQLGCnUuWWS4Af9m6Y="
+      "aarch64-linux": "sha256-Odemvbj5g1uO2p6MH6JxZ8RiLvyBBCZa2fO/nUH9xtU=",
+      "x86_64-linux": "sha256-Vx+6rEd8q6+PTWWpoD4A0U/TVdusy9VBB8nFbe1PXBQ="
     },
-    "version": "0.22.0"
+    "version": "0.23.0"
   },
   "effectcraft": {
     "hashes": {
