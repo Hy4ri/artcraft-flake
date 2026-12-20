@@ -45,10 +45,10 @@
   },
   "effectcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-SpHPKKs5MXPl/uZdt9g7NcoL96wvqdEpQhdgPRKXP84=",
-      "x86_64-linux": "sha256-0XYDXv1auwqLVeOHUEqpz3HQC0+9Vi0g9o+t9v7HN1c="
+      "aarch64-linux": "sha256-aNkeIIIGgCINjUqQ29H31U++Oitzh+RXtKp7IrrsQtQ=",
+      "x86_64-linux": "sha256-3JN0pwzBUaSgDO6i2/oOkBgcb6iddNERiQeUpiwMsoU="
     },
-    "version": "0.26.0"
+    "version": "0.27.0"
   },
   "fieldcraft": {
     "hashes": {
