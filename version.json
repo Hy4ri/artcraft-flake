@@ -145,10 +145,10 @@
   },
   "vectorcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-H+DOIm/wYKaUdil1JGB3p+j3qjHdhCQaj9ga3MYEF7w=",
-      "x86_64-linux": "sha256-Rq8QVCnb95nhFQEj7RnkDFRuz+Knept5Cim3Q4zkhpE="
+      "aarch64-linux": "sha256-GkoxlbjMjpoUGtOYdFzNQybLko1aP7ZCAOs979fhDvg=",
+      "x86_64-linux": "sha256-HRvqo2+3AcUDorSXO9nZpALzVXeba2iON1WoSDouGPc="
     },
-    "version": "0.26.0"
+    "version": "0.27.0"
   },
   "wordcraft": {
     "hashes": {
