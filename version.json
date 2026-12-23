@@ -136,6 +136,13 @@
     },
     "version": "0.21.0"
   },
+  "stencilcraft": {
+    "hashes": {
+      "aarch64-linux": "sha256-6LV6YzWfToT/cy74fraQCti+JaA9yiKEE1uwtzStrdg=",
+      "x86_64-linux": "sha256-gIX5Ts9tSmGbhbeOnF4uJwS5DbEwysN5hsLXny+jwk4="
+    },
+    "version": "0.1.0"
+  },
   "texturecraft": {
     "hashes": {
       "aarch64-linux": "sha256-fqjOKBNiE6uYcFCtiHnPDS9MvSohmIq4lCkojWEYXO8=",
