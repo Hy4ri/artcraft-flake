@@ -28,8 +28,8 @@ stdenv.mkDerivation {
 
   nativeBuildInputs = [ autoPatchelfHook ];
 
-  # C/C++ and Alsa libs required for linking
-  buildInputs = [ stdenv.cc.cc.lib alsa-lib ];
+  # C/C++, Alsa, and D-Bus libs required for linking
+  buildInputs = [ stdenv.cc.cc.lib alsa-lib (lib.getLib dbus) ];
 
   installPhase = ''
     runHook preInstall
