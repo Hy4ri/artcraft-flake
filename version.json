@@ -73,10 +73,10 @@
   },
   "fontcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-JTYocFUzZqmbr364UeIl0Ua/O4wm2axuZwPt5AnQiqU=",
-      "x86_64-linux": "sha256-Bmqxyujblzn3lJKK1F0rAssDzcJ26jriEjZh0ezOKCw="
+      "aarch64-linux": "sha256-UK31wAmJ1PSwuL6AXCCFElVo+ENKGdtREONt05GreO4=",
+      "x86_64-linux": "sha256-ggyQK5hxRSsb4XpqBtHi01g6kuj3O9SXaDzTe8fKwvQ="
     },
-    "version": "0.1.0"
+    "version": "0.2.0"
   },
   "gridcraft": {
     "hashes": {
@@ -159,9 +159,9 @@
   },
   "wordcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-zMX+ewtwXBPderE28WpiaJ9Yp6u9hfP5jalzVIizsL4=",
-      "x86_64-linux": "sha256-wlKKkqGO7Te9GUOTI8+G+2fQUIi1ye+SWlEFwum13ec="
+      "aarch64-linux": "sha256-3UiJubL+7qZRUxnTjBpRNwMKX6dY5c18n+0AP+1zU9o=",
+      "x86_64-linux": "sha256-ROYZwQk5rzjclLEKUJLz1CeJmx2vrWEZpbgq6oANYpM="
     },
-    "version": "0.21.0"
+    "version": "0.22.0"
   }
 }
