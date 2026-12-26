@@ -31,10 +31,10 @@
   },
   "deckcraft": {
     "hashes": {
-      "aarch64-linux": "sha256-8KZslkkEhNmc3NHCB57jeFUeRRcfEuHlS+s7g4e4/qQ=",
-      "x86_64-linux": "sha256-O6J2y5lLWYqiDfw9MqqjmgJd7qxZrquixVwSCwfZIMg="
+      "aarch64-linux": "sha256-PdI/nkShqi5Fl22BrX47LvPOGv9vemmE7hAdKt9mirU=",
+      "x86_64-linux": "sha256-0qFoeJLWFKoi5ye5uQ1FnOVj/CcJx6P0dGLPcOFkpl4="
     },
-    "version": "0.20.0"
+    "version": "0.21.0"
   },
   "designcraft": {
     "hashes": {
